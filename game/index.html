@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Granite &amp; Glide II — Curling</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="rink" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div id="title">GRANITE <span>&amp;</span> GLIDE II</div>
+    <div id="scoreboard"></div>
+    <div id="banner"></div>
+    <div id="controls">
+      <button id="curlL" title="Curl left (Q)">&#8634; CURL</button>
+      <button id="throwBtn" title="Hold to charge, release to throw">HOLD TO THROW</button>
+      <button id="curlR" title="Curl right (E)">CURL &#8635;</button>
+      <button id="sweepBtn" title="Hold S while the stone slides">SWEEP!</button>
+      <button id="restartBtn">RESTART</button>
+    </div>
+    <div id="hint">Aim with the mouse &middot; hold SPACE / THROW to charge weight, release to deliver &middot; Q/E set curl &middot; hold S to sweep the stone farther and straighter</div>
+  </div>
+</div>
+<script src="physics.js"></script>
+<script src="ai.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
